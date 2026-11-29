@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #063123;
+    font-family: serif;
+}
+
+header {
+    text-align: center;
+    color: #e8c166;
+    padding: 20px 10px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+main {
+    max-width: 700px;
+    margin: auto;
+    padding: 16px;
+}
+
+.card {
+    background: #fff6dc;
+    border: 2px solid #e8c166;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+h2 {
+    color: #0a4f37;
+}
+
+.arabic {
+    font-size: 28px;
+    line-height: 2.2;
+    direction: rtl;
+}
+
+.urdu {
+    font-size: 18px;
+    line-height: 2.2;
+    color: #333;
+}
+
+button {
+    background: #0a4f37;
+    color: white;
+    border: 0;
+    border-radius: 20px;
+    padding: 10px 18px;
+    margin: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#install {
+    display: block;
+    margin: 16px auto;
+    background: #e8c166;
+    color: #063123;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#install[hidden] {
+    display: none;
+}
+
+#help {
+    color: white;
+    text-align: center;
+    padding: 10px 16px;
+    line-height: 2.2;
+}
+
+#help[hidden] {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .arabic {
+        font-size: 25px;
+    }
+
+    .urdu {
+        font-size: 17px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+}
